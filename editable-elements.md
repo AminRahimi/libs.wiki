@@ -1,0 +1,1 @@
+http://aminrahimi.github.io/x-editable
