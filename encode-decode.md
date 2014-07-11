@@ -1,0 +1,1 @@
+https://github.com/AminRahimi/jquery-base64
