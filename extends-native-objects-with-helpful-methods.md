@@ -1,0 +1,1 @@
+https://github.com/AminRahimi/Sugar >> 'schfifty'.add(' five')  >"schfifty five"
