@@ -1,1 +1,1 @@
-https://github.com/AminRahimi/jquery-plugins
+https://github.com/AminRahimi/jquery-plugins/tree/master/src/jquery.inherit
